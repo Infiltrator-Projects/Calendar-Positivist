@@ -1,42 +1,9 @@
-# Positivist Calendar — computational and historical model
+# Positivist Calendar · model
 
-| Field | Value |
-| --- | --- |
-| Stable provider ID | `positivist` |
-| Resource kind | `calendar` |
-| Canonical compiled name | `Positivist Calendar.so` |
-| Intended installation | `/System/Resources/Calendars/Positivist Calendar.so` |
+[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
 
-## Maintained model
+Auguste Comte’s Positivist calendar commemorates figures in human history. Its thirteen months, beginning with Moses and ending with Bichat, have four weeks each. The numbered era starts in 1789. The two end festivals have a different status from the numbered weekly dates.
 
-Comte's calendar: 1789 Gregorian is Great Crisis Year 1; thirteen 28-day months plus festival days and Gregorian leap alignment.
+Align the start with Gregorian 1 January and retain its leap predicate. Subtract 1788 from the Gregorian year. Use thirteen periods of 28 ordinary days. Attach the Festival of All the Dead to period 13 day 29. In a long year add the Festival of Holy Women as day 30. Set special on both. Add 1788 to the published year to recover the Gregorian year before a leap test.
 
-## Historical scope / fidelity limitation
-
-**Implemented interpretation:** Positivist calendar proposal.
-
-**Fidelity boundary:** Retrospective proposal, not general historical civil practice.
-
-This is an account of the implemented model, not a claim that a particular mathematical projection was observed or officially used in every historical period. Where the source model uses approximations, retrospective continuation or external ICU/CLDR authorities, that distinction must remain explicit.
-
-## Observable behaviour
-
-The provider owns fields, localized formatting, period starts and navigation. Field extraction determines the supported date domain; every other operation must reject the same invalid input. Switching calendar presentation cannot rewrite canonical instants or event ordering.
-
-## Unsupported inputs and reproducibility
-
-Missing providers are unavailable; consumers must not substitute a different provider with a similar name. Malformed or out-of-range inputs must return an explicit failure without modifying outputs. Module metadata must convey its true ID and kind, independent of filename ordering.
-
-## Provenance
-
-The model and boundary above are documented from the current resource build map, Calendar model matrix and Common historical-fidelity audit. Independent qualification and unresolved limitations are now recorded in [the forensic audit](FORENSIC-AUDIT.md).
-
-- [Libraries/Common temporal sources](https://github.com/Infiltrator-Projects/Libraries/tree/main/resources/temporal)
-- [Current canonical build catalogue](https://github.com/Infiltrator-Projects/Libraries/blob/main/resources/temporal/Makefile)
-- [Calendar chronology and clock models](https://github.com/Infiltrator-Projects/Calendar/blob/main/docs/MODELS.md)
-- [Historical fidelity audit](https://github.com/Infiltrator-Projects/Libraries/blob/main/docs/TEMPORAL_HISTORICAL_FIDELITY.md)
-- [Temporal discovery and executable provider ABI](https://github.com/Infiltrator-Projects/Libraries/blob/main/docs/TEMPORAL_PROVIDERS.md)
-
-## Source copy status
-
-The model-specific implementation and required helpers are now copied into this repository. Its behaviour was compared with the original Common 1.19.78 provider; this adds copy-regression evidence, not a new independent historical audit. See [source provenance](../SOURCE.md) and [validation results](../VALIDATION-RESULTS.json). The original Common implementation remains in place.
+For inversion sum the actual period lengths up to M and add D−1. To compute the proposal’s weekday of a regular day remove all preceding extra days first, then take the remainder modulo seven. A special day has no proposed weekday. Navigation preserves the day coordinate where possible and clamps to the target period length.
