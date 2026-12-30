@@ -1,6 +1,6 @@
 # Positivist Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 Auguste Comte’s Positivist calendar commemorates figures in human history. Its thirteen months, beginning with Moses and ending with Bichat, have four weeks each. The numbered era starts in 1789. The two end festivals have a different status from the numbered weekly dates.
 
