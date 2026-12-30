@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `1eea062a8703`. See the [current packaging](../README.md#packaging).
+
 # Positivist Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-positivist`.

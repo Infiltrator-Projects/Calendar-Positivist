@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `1eea062a8703`. See the [current build and test](../README.md#build-and-test).
+
 # Positivist Calendar — copy validation
 
 ## Completed checks
