@@ -2,9 +2,9 @@
 
 Auguste Comte’s Positivist calendar commemorates figures in human history. Its thirteen months, beginning with Moses and ending with Bichat, have four weeks each. The numbered era starts in 1789. The two end festivals have a different status from the numbered weekly dates.
 
-The InfiltratorOS calendar resource `positivist` implements the rules in the [Positivist Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
+The InfiltratorOS calendar resource `positivist` implements the rules in the [Positivist Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure and tests.
 
-- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=15) from page 15
+- [History, cultural use and regional variants](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=15) from page 15
 - [Source history](SOURCE.md)
 
 ## Build and verify
