@@ -23,3 +23,7 @@ The portable resource is `build/Positivist Calendar.so`. Use `make deb` in a cle
 ## Model boundary
 
 This is a reform proposal. Historical dates were not automatically issued under it. Passing events through the interface must preserve their absolute order, including across days outside the proposed week.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Positivist.so` and `/System/Resources/Manuals/Calendars/Positivist.pdf`. The package identifier remains `calendar-positivist`.
